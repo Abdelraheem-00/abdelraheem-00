@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 184" width="580" height="184">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></linearGradient></defs>
+<rect x=".5" y=".5" width="579" height="183" rx="16" fill="#111833" stroke="#1E2A4A"/>
+<rect x="1" y="1" width="300" height="3" rx="1.5" fill="url(#g)"/>
+<g transform="translate(518,28)" stroke="#3B82F6" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M0 16h7l4-10 6 20 4-10h9"/></g>
+<text x="32" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="650" fill="#E6EAF5">FitZone</text>
+<text x="32" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8A94B3">A fitness platform for workouts</text><text x="32" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8A94B3">and progress tracking.</text>
+<rect x="32" y="134" width="44.8" height="24" rx="12" fill="#3B82F6" fill-opacity=".12" stroke="#3B82F6" stroke-opacity=".35"/><text x="54.4" y="150" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#3B82F6">Web</text><rect x="84.8" y="134" width="82.8" height="24" rx="12" fill="#3B82F6" fill-opacity=".12" stroke="#3B82F6" stroke-opacity=".35"/><text x="126.19999999999999" y="150" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#3B82F6">Frontend</text>
+<text x="548" y="162" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8A94B3">view →</text>
+</svg>
