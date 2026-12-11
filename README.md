@@ -6,6 +6,8 @@ Hey, I'm Abdelraheem. I spend most of my time building on **Odoo**: custom modul
 
 What I enjoy most is the part before the code: sitting with how a business actually works, then turning that into software people want to use.
 
+→ More about me and my work at **[abdelraheem.vercel.app](https://abdelraheem.vercel.app)**
+
 <br/>
 
 <img src="./assets/odoo.svg" width="100%" alt="Odoo: custom modules, extending core apps, integrations and reporting" />
@@ -21,5 +23,6 @@ What I enjoy most is the part before the code: sitting with how a business actua
 <br/><br/>
 
 <p>
+  <a href="https://abdelraheem.vercel.app"><img src="https://img.shields.io/badge/Portfolio-abdelraheem.vercel.app-111111?style=for-the-badge&logo=vercel&logoColor=white&labelColor=3D6BFF" /></a>
   <a href="https://www.linkedin.com/in/abdelraheem-mohamed/"><img src="https://img.shields.io/badge/LinkedIn-Let's_talk-111111?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=FF5B2E" /></a>
 </p>
