@@ -1,40 +1,13 @@
-# Hi, I'm Abdelraheem 👋
+<img src="./assets/bento.svg" width="100%" alt="Abdelraheem Mohamed — Software engineer in Cairo working on Odoo ERP and AI agents" />
 
-I'm a software engineer in Cairo. Most of my days go into **Odoo**: custom modules, ORM work, and connecting ERP systems to everything around them. The rest goes into **AI agents**, and into figuring out where they actually earn their place in a real business workflow and where they're just hype.
+<br/>
 
-I like the messy part of the job: sitting with how a business really runs, then turning that into software people actually use.
+Hey, I'm Abdelraheem. I spend most of my time building on **Odoo**: custom modules, ORM work, and wiring ERP systems into the tools a business already runs on. Lately I've been digging into **AI agents and MCP**, trying to work out where an LLM can genuinely take work off someone's plate inside those systems, and where it's just noise.
 
----
+What I enjoy most is the part before the code: sitting with how a business actually works, then turning that into software people want to use.
 
-### 🔧 What I'm working on now
+<br/>
 
-- Building AI agents that *do things* inside business systems, not just chat about them
-- Experimenting with **MCP** to give LLMs safe, structured access to ERP data and tools
-- Writing Odoo modules that stay maintainable after the third round of "small changes"
-
-### 📂 Things I've built
-
-| Project | What it is |
-|---|---|
-| [Medical Radiology Report Generation](https://github.com/Abdelraheem-00/Medical-Radiology-Report-Generation) | Generating draft radiology reports from medical images with deep learning |
-| [Weather NASA AI](https://github.com/Abdelraheem-00/Wheather_Nasa_AI) | Weather insights built on NASA data, with an AI layer on top |
-| [FitZone](https://github.com/Abdelraheem-00/fitzone) | A fitness app project |
-| [Portfolio](https://github.com/Abdelraheem-00/portfolio) | My personal site: more about me and my work |
-
-### 🧰 What I use day to day
-
-**Python · PostgreSQL · Odoo**: where most of my work lives
-**Docker · Linux · Git**: how it gets shipped and kept running
-**JavaScript / TypeScript · React · Next.js · Flutter**: when a project needs a front end
-
-### 💭 How I like to work
-
-- Understand the process before writing the code
-- Readable over clever
-- Ship something small, then make it better
-
----
-
-### 📫 Let's talk
-
-If you're working on ERP, automation, or AI agents and want to compare notes, or you have a problem that needs solving, reach out on [LinkedIn](https://www.linkedin.com/in/abdelraheem-mohamed/).
+<p>
+  <a href="https://www.linkedin.com/in/abdelraheem-mohamed/"><img src="https://img.shields.io/badge/LinkedIn-Let's_talk-111111?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=FF5B2E" /></a>
+</p>
